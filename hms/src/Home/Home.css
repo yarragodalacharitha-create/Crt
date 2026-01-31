@@ -1,0 +1,67 @@
+.home {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px;
+  background: linear-gradient(135deg, #ffffff, #f6f9ff);
+  border-radius: 22px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.home h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #1f2937;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+.home-img {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 30px auto;
+  border-radius: 20px;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.home-img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 28px 50px rgba(0, 0, 0, 0.2);
+}
+
+.home p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #374151;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    padding: 25px;
+    margin: 30px 15px;
+  }
+
+  .home h1 {
+    font-size: 26px;
+  }
+
+  .home p {
+    font-size: 16px;
+  }
+}
